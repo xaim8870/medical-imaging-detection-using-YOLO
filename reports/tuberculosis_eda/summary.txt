@@ -1,0 +1,49 @@
+
+DATASET SUMMARY
+
+Total images: 1265
+Valid images: 1265
+Corrupt images: 0
+
+Images with labels: 1218
+Images with missing labels: 0
+Images with empty labels: 47
+
+Total bounding boxes: 9969
+Invalid label rows: 0
+
+Splits:
+split
+train    1012
+val       253
+
+Images per label status:
+label_status
+ok       1218
+empty      47
+
+Boxes per class:
+class_id
+0    9969
+
+Image resolution summary:
+        width  height  aspect_ratio
+count  1265.0  1265.0  1.265000e+03
+mean   1632.0  1224.0  1.333333e+00
+std       0.0     0.0  2.221324e-16
+min    1632.0  1224.0  1.333333e+00
+25%    1632.0  1224.0  1.333333e+00
+50%    1632.0  1224.0  1.333333e+00
+75%    1632.0  1224.0  1.333333e+00
+max    1632.0  1224.0  1.333333e+00
+
+Bounding box summary:
+                 w            h         area  abs_box_width  abs_box_height  abs_box_area
+count  9969.000000  9969.000000  9969.000000    9969.000000     9969.000000   9969.000000
+mean      0.040468     0.055063     0.002157      66.043234       67.396930   4309.024877
+std       0.014793     0.019539     0.000962      24.142751       23.915641   1920.703109
+min       0.011642     0.008170     0.000200      19.000000       10.000000    400.000000
+25%       0.029412     0.040033     0.001507      48.000000       49.000000   3010.000000
+50%       0.037990     0.052288     0.001982      62.000000       64.000000   3960.000000
+75%       0.049020     0.066993     0.002627      80.000000       82.000000   5248.000000
+max       0.120711     0.164216     0.013754     197.000000      201.000000  27475.000000

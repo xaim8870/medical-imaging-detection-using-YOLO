@@ -1,0 +1,79 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+yolo-venv/
+venv/
+.env/
+.venv/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/interim/
+data/yolo/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+
+# YOLO training cache
+*.cache
+labels.cache
+
+# External repositories
+external/yolov5/
+
+# Large experiment artifacts
+experiments/**/weights/
+experiments/**/*.pt
+experiments/**/*.pth
+
+# Keep experiment metrics and plots
+!experiments/**/results.csv
+!experiments/**/results.png
+!experiments/**/confusion_matrix.png
+!experiments/**/F1_curve.png
+!experiments/**/P_curve.png
+!experiments/**/R_curve.png
+!experiments/**/PR_curve.png
+!experiments/**/opt.yaml
+!experiments/**/hyp.yaml
+
+# Curated results: ignore weights only
+results/**/weights/
+results/**/*.pt
+results/**/*.pth
+
+# Keep benchmark files and plots
+!benchmarks/
+!benchmarks/**
+!results/**/*.csv
+!results/**/*.png
+!results/**/*.jpg
+!results/**/*.yaml
+
+# Reports: keep summary + plots, ignore huge overlays if needed
+reports/**/sample_overlays/
+!reports/**/*.txt
+!reports/**/*.csv
+!reports/**/*.png
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+"@ | Set-Content .gitignore
+Turbo/
+results/**/weights/

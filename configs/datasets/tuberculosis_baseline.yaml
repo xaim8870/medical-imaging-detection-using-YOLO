@@ -1,0 +1,7 @@
+path: D:/medical-object-detection-yolo/data/processed/tuberculosis_baseline
+train: images/train
+val: images/val
+
+nc: 1
+names:
+  0: tuberculosis_bacillus
