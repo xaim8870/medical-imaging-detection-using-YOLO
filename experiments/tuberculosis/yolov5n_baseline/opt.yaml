@@ -1,6 +1,6 @@
 weights: yolov5n.pt
 cfg: ''
-data: D:\medical-object-detection-yolo\configs\datasets\tuberculosis_baseline.yaml
+data: configs\datasets\tuberculosis.yaml
 hyp:
   lr0: 0.01
   lrf: 0.01
@@ -31,7 +31,7 @@ hyp:
   mixup: 0.0
   copy_paste: 0.0
 epochs: 100
-batch_size: 4
+batch_size: 2
 imgsz: 1024
 rect: false
 resume: false
@@ -50,7 +50,7 @@ multi_scale: false
 single_cls: false
 optimizer: SGD
 sync_bn: false
-workers: 8
+workers: 0
 project: experiments\tuberculosis
 name: yolov5n_baseline
 exist_ok: true

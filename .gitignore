@@ -1,61 +1,19 @@
-@"
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.egg-info/
-.pytest_cache/
-
-# Virtual environments
-yolo-venv/
-venv/
-.env/
-.venv/
-
-# Raw and processed datasets
-data/raw/
-data/processed/
-data/interim/
-data/yolo/
-
-# Model weights and checkpoints
-*.pt
-*.pth
-*.onnx
-*.engine
-*.tflite
-*.pb
-
-# YOLO training cache
-*.cache
-labels.cache
-
 # External repositories
 external/yolov5/
+external/YOLOv5/
+external/YOLOv6/
 
-# Large experiment artifacts
-experiments/**/weights/
-experiments/**/*.pt
-experiments/**/*.pth
-
-# Keep experiment metrics and plots
-!experiments/**/results.csv
-!experiments/**/results.png
-!experiments/**/confusion_matrix.png
-!experiments/**/F1_curve.png
-!experiments/**/P_curve.png
-!experiments/**/R_curve.png
-!experiments/**/PR_curve.png
-!experiments/**/opt.yaml
-!experiments/**/hyp.yaml
+# Ignore all experiment outputs
+experiments/
+Turbo/
+data/
 
 # Curated results: ignore weights only
 results/**/weights/
 results/**/*.pt
 results/**/*.pth
 
-# Keep benchmark files and plots
+# Keep benchmark and curated-result files
 !benchmarks/
 !benchmarks/**
 !results/**/*.csv
@@ -63,17 +21,9 @@ results/**/*.pth
 !results/**/*.jpg
 !results/**/*.yaml
 
-# Reports: keep summary + plots, ignore huge overlays if needed
+# Reports are committed, except large overlays
 reports/**/sample_overlays/
-!reports/**/*.txt
-!reports/**/*.csv
-!reports/**/*.png
-
-# OS/editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-"@ | Set-Content .gitignore
-Turbo/
-results/**/weights/
+weights/
+yolo-venv/
+!yolo5n.pt
+*.pt

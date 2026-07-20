@@ -1,0 +1,8 @@
+train: 'D:\medical-object-detection-yolo\data\processed\kidney-stone-yolov6\images\train'
+val: 'D:\medical-object-detection-yolo\data\processed\kidney-stone-yolov6\images\val'
+test: 'D:\medical-object-detection-yolo\data\processed\kidney-stone-yolov6\images\test'
+
+nc: 1
+
+names:
+  - stone
